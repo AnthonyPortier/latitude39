@@ -1,6 +1,6 @@
-# SCI Latitude 39 — dossier banque
+# SARL Latitude 39 — dossier banque
 
-Site vitrine du dossier banque **SCI Latitude 39 / Domaine Gréoux**.
+Site vitrine du dossier banque **SARL Latitude 39 / Domaine Gréoux**.
 
 **Repo :** https://github.com/AnthonyPortier/latitude39  
 **Site :** https://latitude39-wheat.vercel.app

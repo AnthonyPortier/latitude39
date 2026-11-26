@@ -257,7 +257,7 @@ export function ChartChambres() {
     <Panel>
       <ChartTitle
         title="Répartition des logements"
-        subtitle="Cible SCI · 7 lots — 5 × T2 + 2 × T3"
+        subtitle="Cible SARL · 7 lots — 5 × T2 + 2 × T3"
       />
       <div className="h-64 w-full max-w-md mx-auto">
         <ResponsiveContainer>

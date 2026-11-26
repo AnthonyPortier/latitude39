@@ -18,7 +18,7 @@ export const DOC_META: Record<
     title: "Business plan — dossier banque",
     nav: "Business plan",
     description:
-      "Business plan et dossier de financement SCI Latitude 39 — acquisition Domaine Gréoux.",
+      "Business plan et dossier de financement SARL Latitude 39 — acquisition Domaine Gréoux.",
   },
   "etude-marche-greoux": {
     title: "Étude de marché — Gréoux",
@@ -41,7 +41,7 @@ export const DOC_META: Record<
     title: "Les associés",
     nav: "Les associés",
     description:
-      "Présentation des quatre associés de la SCI Latitude 39 — rôles, parcours et apports.",
+      "Présentation des quatre associés de la SARL Latitude 39 — rôles, parcours et apports.",
   },
 };
 

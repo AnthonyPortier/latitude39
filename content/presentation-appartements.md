@@ -1,4 +1,4 @@
-# Présentation des appartements — SCI Latitude 39
+# Présentation des appartements — SARL Latitude 39
 
 **Bien :** domaine au 94 Chemin des Relarguiers, 04800 Gréoux-les-Bains  
 **Parc cible :** **7 logements** (lots 1 à 7) — **5 T2** déjà commercialisés chez la vendeuse, et **2 T3** issus de la division de la maison principale  
@@ -11,7 +11,7 @@ Ce document présente chaque lot avec photos et éléments utiles pour le dossie
 ## Synthèse du parc locatif
 
 
-| Lot | Nom actuel (vendeuse) | Typologie | Surface indiquée | Couchages (offre SCI) |
+| Lot | Nom actuel (vendeuse) | Typologie | Surface indiquée | Couchages (offre SARL) |
 | --- | --------------------- | --------- | ---------------- | --------------------- |
 | 1 | Le Chalet | T2 | 30 m² (+ terrasse 15 m²) | **4** |
 | 2 | Soleil d’Est | T2 | 22 m² | **4** |
@@ -47,7 +47,7 @@ Le bien se situe au **94 Chemin des Relarguiers, 04800 Gréoux-les-Bains**, dans
 
 ## Lots 1 à 5 — Les cinq T2 (offre actuelle de la vendeuse)
 
-Chez la vendeuse, ces logements sont proposés pour **2 personnes**. L’offre SCI les commercialisera pour **4 couchages**, avec le supplément de +5 € par nuit et par couchage au-delà de 2 personnes. Chaque appartement dispose d’un coin extérieur (jardin ou terrasse) et de l’accès aux parties communes (piscine, pétanque, buanderie).
+Chez la vendeuse, ces logements sont proposés pour **2 personnes**. L’offre SARL les commercialisera pour **4 couchages**, avec le supplément de +5 € par nuit et par couchage au-delà de 2 personnes. Chaque appartement dispose d’un coin extérieur (jardin ou terrasse) et de l’accès aux parties communes (piscine, pétanque, buanderie).
 
 ---
 
@@ -55,7 +55,7 @@ Chez la vendeuse, ces logements sont proposés pour **2 personnes**. L’offre S
 
 **Référence vendeuse :** [Le chalet](https://www.lemasdesrelarguiers.com/lechalet)  
 **Surface :** 30 m² + terrasse bois couverte d’environ 15 m², orientation sud  
-**Couchages SCI :** 4
+**Couchages SARL :** 4
 
 Petit chalet indépendant, clairement séparé des autres logements. Il comprend une chambre, une salle d’eau avec douche (environ 6 m²) et une cuisine ouverte sur un salon (environ 18 m²). La grande terrasse abritée, orientée sud, avec jardin à disposition, en fait un produit très lisible pour les couples et les petites familles.
 
@@ -74,9 +74,9 @@ Petit chalet indépendant, clairement séparé des autres logements. Il comprend
 
 **Référence vendeuse :** [Soleil d’Est](https://www.lemasdesrelarguiers.com/studio-est)  
 **Surface :** 22 m², rez-de-chaussée, orientation est  
-**Couchages SCI :** 4
+**Couchages SARL :** 4
 
-Appartement cosy au rez-de-chaussée : cuisine et chambre donnant directement sur le jardin. Orientation est, coin extérieur privatif avec parasol et salon de jardin. Format idéal pour les cures thermales et les courts séjours, tout en restant commercialisable à 4 couchages côté SCI.
+Appartement cosy au rez-de-chaussée : cuisine et chambre donnant directement sur le jardin. Orientation est, coin extérieur privatif avec parasol et salon de jardin. Format idéal pour les cures thermales et les courts séjours, tout en restant commercialisable à 4 couchages côté SARL.
 
 **Équipements :** cuisine équipée (même standard que le Chalet), literie 140 cm, linge de lit fourni, télévision. Wifi disponible dans tous les lots. Accès buanderie commune.
 ![Lot 2 — Coin jardin privatif](/appartements/lot2-soleil-est-01.jpg)
@@ -93,9 +93,9 @@ Appartement cosy au rez-de-chaussée : cuisine et chambre donnant directement su
 
 **Référence vendeuse :** [Soleil d’Ouest](https://www.lemasdesrelarguiers.com/studio-ouest)  
 **Surface :** 33 m², rez-de-chaussée, orientation ouest  
-**Couchages SCI :** 4
+**Couchages SARL :** 4
 
-Appartement au rez-de-chaussée avec cuisine et chambre ouvrant sur une petite terrasse. Orientation ouest, accès jardin, piscine et pétanque. Literie 180 cm (deux matelas 90 cm côte à côte), adaptée à une occupation à deux couchages de base et extensible à 4 côté SCI.
+Appartement au rez-de-chaussée avec cuisine et chambre ouvrant sur une petite terrasse. Orientation ouest, accès jardin, piscine et pétanque. Literie 180 cm (deux matelas 90 cm côte à côte), adaptée à une occupation à deux couchages de base et extensible à 4 côté SARL.
 
 **Équipements :** cuisine équipée, linge de lit fourni, télévision dans la chambre, buanderie commune. Wifi disponible dans tous les lots.
 ![Lot 3 — Façade et terrasse](/appartements/lot3-soleil-ouest-01.jpg)
@@ -112,7 +112,7 @@ Appartement au rez-de-chaussée avec cuisine et chambre ouvrant sur une petite t
 
 **Référence vendeuse :** [Soleil du Sud](https://www.lemasdesrelarguiers.com/studio1er-etage)  
 **Surface :** 37 m², premier étage, orientation sud  
-**Couchages SCI :** 4
+**Couchages SARL :** 4
 
 Appartement au premier étage avec cuisine et chambre ouvrant sur une grande terrasse abritée, vue dégagée sur la verdure. Orientation sud, climatisation réversible, literie récente (deux lits 90 cm côte à côte) et canapé. C’est le plus grand des cinq T2 actuellement loués, il figure parmi les unités les plus productives dans les listes de réservations de la vendeuse.
 
@@ -131,7 +131,7 @@ Appartement au premier étage avec cuisine et chambre ouvrant sur une grande ter
 
 **Référence vendeuse :** [Le Gryselien](https://www.lemasdesrelarguiers.com/le-petit-dernier)  
 **Surface :** 33 m² (mis en location début 2019)  
-**Couchages SCI :** 4
+**Couchages SARL :** 4
 
 Appartement plus récent dans le parc vendeur : chambre d’environ 13 m², salle de bains avec baignoire et douche (environ 7 m²), WC séparé, cuisine d’environ 12 m² et petite terrasse sur le jardin. Orientation est / nord-est, avec vue vers le village et le château. Cuisine bien équipée, literie 140 cm.
 
@@ -154,7 +154,7 @@ La **maison principale** du domaine sera **divisée en deux appartements de type
 
 **État des lieux :** **un des deux T3 est déjà complet** (cuisine et salle de bains en place). Après menuiseries Alaplast (**29 624,40 € TTC**) et clim Verdon PE DE00000899 (**6 016,80 € TTC**), le **reste d’enveloppe de 14 358,80 €** finance la **séparation** et la **création de la cuisine et de la salle de bains** sur l’autre T3.
 
-Cette opération porte le parc de **5 logements** aujourd’hui exploités par la vendeuse à **7 lots** côté SCI. Les surfaces exactes après division ne sont pas encore figées, le prévisionnel retient environ **21 600 €** de chiffre d’affaires annuel par T3 (hypothèse business plan), avec le même principe tarifaire de base (2 couchages inclus, puis +5 € par nuit et par couchage supplémentaire).
+Cette opération porte le parc de **5 logements** aujourd’hui exploités par la vendeuse à **7 lots** côté SARL. Les surfaces exactes après division ne sont pas encore figées, le prévisionnel retient environ **21 600 €** de chiffre d’affaires annuel par T3 (hypothèse business plan), avec le même principe tarifaire de base (2 couchages inclus, puis +5 € par nuit et par couchage supplémentaire).
 
 Les photographies ci-dessous montrent **l’état actuel de la maison et de ses abords** (façades, terrasses, jardin, pièces de vie). Elles servent de support visuel au projet de division.
 

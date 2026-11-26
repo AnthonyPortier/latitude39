@@ -18,11 +18,11 @@ const sans = Source_Sans_3({
 
 export const metadata: Metadata = {
   title: {
-    default: "SCI Latitude 39 — Domaine Gréoux",
-    template: "%s · SCI Latitude 39",
+    default: "SARL Latitude 39 — Domaine Gréoux",
+    template: "%s · SARL Latitude 39",
   },
   description:
-    "Dossier banque SCI Latitude 39 — acquisition Domaine Gréoux-les-Bains : business plan, étude de marché et graphiques.",
+    "Dossier banque SARL Latitude 39 — acquisition Domaine Gréoux-les-Bains : business plan, étude de marché et graphiques.",
 };
 
 export default function RootLayout({

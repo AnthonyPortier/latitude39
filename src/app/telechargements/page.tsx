@@ -4,7 +4,7 @@ import path from "path";
 
 export const metadata: Metadata = {
   title: "Téléchargements PDF",
-  description: "PDF du dossier banque SCI Latitude 39.",
+  description: "PDF du dossier banque SARL Latitude 39.",
 };
 
 type PdfEntry = {
@@ -16,25 +16,25 @@ type PdfEntry = {
 /** Liste explicite — évite tout libellé ambigu / tronqué */
 const PDFS: PdfEntry[] = [
   {
-    name: "SCI-Latitude39-business-plan-banque.pdf",
+    name: "SARL-Latitude39-business-plan-banque.pdf",
     label: "Business plan",
     noTranslate: true,
   },
   {
-    name: "SCI-Latitude39-etude-marche-greoux.pdf",
+    name: "SARL-Latitude39-etude-marche-greoux.pdf",
     label: "Étude de marché Gréoux",
   },
   {
-    name: "SCI-Latitude39-etude-marche-graphiques.pdf",
+    name: "SARL-Latitude39-etude-marche-graphiques.pdf",
     label: "Étude — données / graphiques",
   },
   {
-    name: "SCI-Latitude39-presentation-appartements.pdf",
+    name: "SARL-Latitude39-presentation-appartements.pdf",
     label: "Fiche appartements",
     noTranslate: true,
   },
   {
-    name: "SCI-Latitude39-presentation-associes.pdf",
+    name: "SARL-Latitude39-presentation-associes.pdf",
     label: "Présentation des associés",
   },
 ];

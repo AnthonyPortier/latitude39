@@ -1,10 +1,13 @@
-# Dossier banque — SCI Latitude 39
+# Dossier banque — SARL Latitude 39
 
 ## Acquisition Domaine Gréoux-les-Bains (location meublée / saisonnière)
 
 **Date :** 10 octobre 2026  
 **Objet :** Demande de financement pour l’acquisition du domaine et les travaux associés  
-**Emprunteur :** SCI Latitude 39 (à l’IS) — **création en cours**  
+**Emprunteur :** SARL Latitude 39 (à l’IS) — **création en cours** (cabinet **Secoval**, Manosque)  
+**Siège social :** 94 Chemin des Relarguiers, 04800 Gréoux-les-Bains  
+**Gérant :** Anthony Portier — **sans rémunération**  
+**Capital social :** **1 000 €** (250 € × 4 associés)  
 **Associés (25 % chacun) :** Pauline Renaux · Manon Pénicaud · Michaël Lezzi · Anthony Portier
 
 ---
@@ -46,7 +49,7 @@ L’enveloppe de **50 000 €** finance le remplacement des menuiseries (simple 
 | **Reste = budget division T3** (séparation + cuisine + SDB) | **14 358,80 €** |
 | **Total enveloppe** | **50 000 €** |
 
-**En année 1**, aucune rémunération ne sera versée aux associés : la priorité est de consolider la trésorerie de la SCI.
+**En année 1**, aucune rémunération ne sera versée aux associés ni au gérant : la priorité est de consolider la trésorerie de la SARL.
 
 ---
 
@@ -71,20 +74,20 @@ L’enveloppe de **50 000 €** finance le remplacement des menuiseries (simple 
 ## 3. Organisation
 
 
-| Associé      | Parts     | Apport       | Rôle opérationnel                    |
-| ------------ | --------- | ------------ | ------------------------------------ |
-| Mme Renaux   | 25 %      | 15 000 €     | Relation clients et messages         |
-| Mme Pénicaud | 25 %      | 15 000 €     | Suivi administratif                  |
-| M. Lezzi     | 25 %      | 15 000 €     | Entretien du jardin et de la piscine |
-| M. Portier   | 25 %      | 15 000 €     | Ménage et travaux courants           |
-| **Total**    | **100 %** | **60 000 €** |                                      |
+| Associé      | Parts     | Capital social | Apport frais de notaire | Rôle opérationnel                    |
+| ------------ | --------- | -------------- | ----------------------- | ------------------------------------ |
+| Mme Renaux   | 25 %      | 250 €          | 15 000 €                | Relation clients et messages         |
+| Mme Pénicaud | 25 %      | 250 €          | 15 000 €                | Suivi administratif                  |
+| M. Lezzi     | 25 %      | 250 €          | 15 000 €                | Entretien du jardin et de la piscine |
+| M. Portier   | 25 %      | 250 €          | 15 000 €                | Ménage et travaux courants ; **gérant** (sans rémunération) |
+| **Total**    | **100 %** | **1 000 €**    | **60 000 €**            |                                      |
 
 
-Ces apports (15 000 € × 4) sont destinés au règlement des **frais de notaire**.
+Le **capital social** de **1 000 €** (250 € × 4) est distinct des **60 000 €** d’apports destinés exclusivement aux **frais de notaire** de l’acte immobilier.
 
 - **Accueil :** les voyageurs accèdent au logement via une **boîte à clé**.  
 - **Messages :** la majorité des échanges est automatisée.  
-- **Structure juridique :** **SCI Latitude 39** à l’**IS** (création en cours).  
+- **Structure juridique :** **SARL Latitude 39** à l’**IS** — siège au domaine — **création en cours** (cabinet **Secoval**, Manosque). Gérant : **Anthony Portier**, sans rémunération.  
 - **Site internet propre :** canal de réservation direct poussé au maximum, afin d’éviter toute commission plateforme sur ces réservations. Le taux de conversion reste à prouver, Airbnb, Abritel et Booking pourront servir d’appoint.
 
 ---
@@ -115,7 +118,7 @@ Cela représente **512 nuitées** réservées, réparties sur 24 séjours.
 | Capacité année pleine             | Nuitées possibles | Déjà booké | **Reste à vendre** |
 | --------------------------------- | ----------------- | ---------- | ------------------ |
 | 5 logements (parc vendeur actuel) | 1 825             | 512        | **1 313**          |
-| 7 logements (cible SCI)           | 2 555             | 512        | **2 043**          |
+| 7 logements (cible SARL)           | 2 555             | 512        | **2 043**          |
 
 
 Nous disposons donc d’un pipeline de chiffre d’affaires dès la première saison suivant l’acte. La majorité du calendrier reste toutefois à remplir, en particulier hors de la période mars–octobre et sur les lots encore peu ou pas bookés.
@@ -153,7 +156,7 @@ Dans **A, A.1 et A.2**, le parc est **5 T2 + 2 T3**, capacité **4 / 6**, multi-
 ### Capacités et tarif par couchage
 
 
-| Typologie     | Chez la vendeuse                    | Offre SCI (cible) |
+| Typologie     | Chez la vendeuse                    | Offre SARL (cible) |
 | ------------- | ----------------------------------- | ----------------- |
 | T2 (2 pièces) | Commercialisés pour **2 personnes** | **4 couchages**   |
 | T3 (3 pièces) | — (lots issus de la division)       | **6 couchages**   |
@@ -189,19 +192,19 @@ Le taux de passage par le site n’est pas encore garanti, l’objectif est de l
 
 #### Détail des charges courantes (année pleine, 7 lots — indicatif)
 
-Cette estimation s’appuie sur les charges réelles de la vendeuse, recalée sur **7 logements** en année pleine. L’entretien de la piscine, du jardin et le gros entretien sont assurés par **Mickael et Anthony** : seuls les fournitures et consommables restent à la charge de la SCI.
+Cette estimation s’appuie sur les charges réelles de la vendeuse, recalée sur **7 logements** en année pleine. L’entretien de la piscine, du jardin et le gros entretien sont assurés par **Mickael et Anthony** : seuls les fournitures et consommables restent à la charge de la SARL.
 
 
 | Charge                                      | Montant / an | Commentaire                                                                                                                                                                               |
 | ------------------------------------------- | ------------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Taxe foncière                               | 4 750 €      | Impôt annuel sur la propriété du bien. Montant repris de la vendeuse (≈ 4 732–4 767 €), **à confirmer** avec l’avis d’imposition.                                                          |
-| CFE (Cotisation Foncière des Entreprises)   | 1 650 €      | Taxe locale liée à l’**activité** de location, et non au bâti. Chiffre issu du LMNP vendeur, la SCI à l’IS aura sa propre CFE, donc **à recalculer** avec le comptable.                  |
+| CFE (Cotisation Foncière des Entreprises)   | 1 650 €      | Taxe locale liée à l’**activité** de location, et non au bâti. Chiffre issu du LMNP vendeur, la SARL à l’IS aura sa propre CFE, donc **à recalculer** avec le comptable.                  |
 | Assurances (immeuble / PNO)                 | 600 €        | Assurance du bâtiment et responsabilité du propriétaire non occupant. Couverture indispensable même sans présence permanente sur place.                                                   |
 | Électricité (EDF)                           | 5 000 €      | Consommation des parties communes et des logements en saisonnier (l’hôte paie souvent l’électricité incluse). Rehaussé par rapport à la vendeuse (≈ 3,7 k€) pour **7 lots** et **12 mois**. |
 | Fuel / chauffage                            | 4 000 €      | Chauffage du domaine et des logements. Même logique : année pleine et davantage de lots que chez la vendeuse (≈ 3,2 k€).                                                                   |
 | Eau (DLVA)                                  | 800 €        | Abonnement et consommation d’eau du site (réseau local DLVA). Légèrement au-dessus du niveau vendeur pour tenir compte des 7 lots.                                                         |
 | Site internet (hébergement)                 | 10 €         | Anthony (développeur) crée et maintient le site ainsi que l’outil de réservation, seul l’hébergement reste à environ 10 € / an.                                                          |
-| Comptable                                   | 600 €        | Tenue de comptabilité et déclarations de la SCI (IS). Ordre de grandeur, le devis réel dépendra du cabinet.                                                                              |
+| Comptable                                   | 600 €        | Tenue de comptabilité et déclarations de la SARL (IS). Ordre de grandeur, le devis réel dépendra du cabinet.                                                                              |
 | Fournitures piscine & jardin                | 400 €        | Produits d’entretien, engrais et petit matériel. **Pas de prestataire** : Mickael et Anthony assurent l’entretien eux-mêmes.                                                              |
 | Produits ménage / consommables              | 500 €        | Lessive, produits d’entretien, café et consommables entre deux locataires. Les ménages sont assurés par Anthony.                                                                          |
 | Petits entretiens / clim (contrats, pièces) | 400 €        | Contrats d’entretien clim, petites pièces et dépannages courants — **hors** enveloppe travaux de 50 k€.                                                                                   |
@@ -210,7 +213,7 @@ Cette estimation s’appuie sur les charges réelles de la vendeuse, recalée su
 | **Total charges courantes**                 | **21 360 €** | Somme des lignes ci-dessus.                                                                                                                                                               |
 
 
-*Selon la consommation réelle et le montant définitif de CFE de la SCI, les charges courantes devraient rester dans une fourchette d’environ **20 à 25 k€**. Avec un taux d’emprunt entre **3,6 % et 4 %** sur **650 000 €**, l’excédent avant IS se situe alors autour de **+33 000 à +40 000 €**. Le chiffre d’affaires cible s’appuie sur **≈ 18 000 € / an par T2** (référence du T2 déjà exploité par Anthony Portier à Vinon-sur-Verdon, PriceLabs Forecast 2026 ≈ **18 257 €**, occupation prévisionnelle **87 %**) et **≈ 21 600 € / an par T3** (+20 %). La capacité affichée est de **4 couchages par T2** et **6 par T3**, avec un supplément de **+5 € / nuit / couchage** au-delà de 2 personnes (voir ci-dessus) — potentiel complémentaire non chiffré dans les 133 000 €.*
+*Selon la consommation réelle et le montant définitif de CFE de la SARL, les charges courantes devraient rester dans une fourchette d’environ **20 à 25 k€**. Avec un taux d’emprunt entre **3,6 % et 4 %** sur **650 000 €**, l’excédent avant IS se situe alors autour de **+33 000 à +40 000 €**. Le chiffre d’affaires cible s’appuie sur **≈ 18 000 € / an par T2** (référence du T2 déjà exploité par Anthony Portier à Vinon-sur-Verdon, PriceLabs Forecast 2026 ≈ **18 257 €**, occupation prévisionnelle **87 %**) et **≈ 21 600 € / an par T3** (+20 %). La capacité affichée est de **4 couchages par T2** et **6 par T3**, avec un supplément de **+5 € / nuit / couchage** au-delà de 2 personnes (voir ci-dessus) — potentiel complémentaire non chiffré dans les 133 000 €.*
 
 ---
 
@@ -282,17 +285,17 @@ Seuil de solvabilité saisonnier (commissions 20 %) : CA brut ≥ **84 825 €**
 
 - **T2 :** l’avis MiezImmo du **20/10/2026** donne des fourchettes hors charges par lot (T2 de 22–37 m² : 600–730 €). Nous retenons **660 €** par T2, soit une moyenne prudente des milieux de fourchette.  
 - **T3 :** l’avis estime les deux T3 (Apt 6 ≈ 50 m² et Apt 7 T3/4 mezzanine) dans la fourchette **850–950 € HC**. Nous retenons le **bas de fourchette : 850 €** par T3, base unique pour les deux lots.  
-- Document source : `AVIS_DE_VALEUR_LOCATIF.pdf`.
+- Document source : [`AVIS_DE_VALEUR_LOCATIF.pdf``AVIS_DE_VALEUR_LOCATIF.pdf`.
 
 ### Adaptation des charges au mode « location meublée à l’année »
 
 Si l’on reprenait telles quelles les charges d’un modèle saisonnier (fluides inclus, environ 20 k€), avec une annuité sur 20 ans (environ 46–47 k€) et un chiffre d’affaires locatif classique (environ 60 k€), l’équilibre serait insuffisant.  
-Le scénario B retient donc les **règles habituelles de la location meublée à l’année** : les locataires paient leurs consommations (eau, électricité, chauffage), et la SCI ne conserve que les charges structurelles du propriétaire — taxe foncière, assurance immeuble et entretien courant.
+Le scénario B retient donc les **règles habituelles de la location meublée à l’année** : les locataires paient leurs consommations (eau, électricité, chauffage), et la SARL ne conserve que les charges structurelles du propriétaire — taxe foncière, assurance immeuble et entretien courant.
 
 ### Bases de ce scénario
 
 - Les **7 logements** sont loués à l’année en meublé, pour un chiffre d’affaires locatif d’environ **60 000 €**.  
-- Les **locataires** paient l’eau, l’électricité et le chauffage, la SCI conserve surtout la taxe foncière, l’assurance, la comptabilité, la CFE et le petit entretien.  
+- Les **locataires** paient l’eau, l’électricité et le chauffage, la SARL conserve surtout la taxe foncière, l’assurance, la comptabilité, la CFE et le petit entretien.  
 - La rotation est plus faible qu’en saisonnier : il n’y a ni commissions de plateforme ni turnover de type Airbnb, ce qui allège les charges du propriétaire.  
 - L’emprunt est remboursé sur **20 ans**, **aucune rémunération** n’est versée aux associés en année 1.
 
@@ -304,13 +307,13 @@ Même lorsque le **locataire paie ses fluides** (électricité, eau, chauffage),
 | Qui paie ?                          | Exemples                                                                                                                                         |
 | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Locataire**                       | Électricité, eau et fuel / chauffage de son appartement                                                                                          |
-| **Propriétaire (SCI)**              | Taxe foncière, assurance immeuble / PNO, comptable, CFE, petites réparations et fournitures                                                      |
-| **Fait en interne (pas de presta)** | Entretien de la **piscine, du jardin et gros entretien** par **Mickael Lezzi et Anthony Portier** (temps associé, coût SCI ≈ fournitures seules) |
+| **Propriétaire (SARL)**              | Taxe foncière, assurance immeuble / PNO, comptable, CFE, petites réparations et fournitures                                                      |
+| **Fait en interne (pas de presta)** | Entretien de la **piscine, du jardin et gros entretien** par **Mickael Lezzi et Anthony Portier** (temps associé, coût SARL ≈ fournitures seules) |
 
 
-Ces postes constituent les **dépenses courantes** de la SCI en tant que propriétaire, elles restent distinctes du remboursement du prêt et des gros travaux exceptionnels.
+Ces postes constituent les **dépenses courantes** de la SARL en tant que propriétaire, elles restent distinctes du remboursement du prêt et des gros travaux exceptionnels.
 
-Dans ce scénario, nous retenons environ **9 000 € par an** pour ces charges. Le montant reste contenu parce que l’entretien de la piscine, du jardin et le gros entretien sont assurés par les associés eux-mêmes (seules les fournitures restent à la charge de la SCI).
+Dans ce scénario, nous retenons environ **9 000 € par an** pour ces charges. Le montant reste contenu parce que l’entretien de la piscine, du jardin et le gros entretien sont assurés par les associés eux-mêmes (seules les fournitures restent à la charge de la SARL).
 
 ### Compte de résultat B (emprunt 20 ans)
 
@@ -329,7 +332,7 @@ Dans ce scénario, nous retenons environ **9 000 € par an** pour ces charges. 
 ### Synthèse du scénario B
 
 - Le modèle prévu reste la location saisonnière (**A**, ou a minima **A.1**), le B n’est qu’une **hypothèse alternative**, dans laquelle les **7 logements** seraient loués à l’année en meublé pour un chiffre d’affaires d’environ **60 000 €**.  
-- Les locataires paient leurs consommations, la SCI conserve les charges propriétaire (environ **9 000 €** / an), un emprunt sur **20 ans**, et **aucune rémunération** des associés en année 1.  
+- Les locataires paient leurs consommations, la SARL conserve les charges propriétaire (environ **9 000 €** / an), un emprunt sur **20 ans**, et **aucune rémunération** des associés en année 1.  
 - Dans ces conditions, le résultat avant IS reste **excédentaire** (environ **+3 700 à +5 400 €** selon le taux).  
 - Face à **A.2** (méthode vendeuse sur 7 lots, **non rentable** ≈ −9,6 k€), **B est préférable** : coûts plus légers, fluides locataire, pas de commissions plateforme.
 
@@ -444,10 +447,10 @@ Ces évolutions renforcent la capacité de croissance du domaine, sans modifier 
 ## 8. Jalons du projet et conditions suspensives
 
 <div class="jalons-bloc">
-<p><strong>Où en est le projet :</strong> l’<strong>offre d’achat</strong> et le <strong>compromis de vente</strong> sont <strong>signés</strong> (étapes passées). L’étape courante combine la <strong>création de la SCI Latitude 39</strong> (Maître Lelouard) et la <strong>recherche de financement</strong> auprès des banques. Viennent ensuite, dans le calendrier déjà fixé au dossier : l’<strong>acte authentique</strong>, les <strong>travaux</strong>, puis la <strong>mise en exploitation</strong> des lots 1 à 7.</p>
+<p><strong>Où en est le projet :</strong> l’<strong>offre d’achat</strong> et le <strong>compromis de vente</strong> sont <strong>signés</strong> (étapes passées). L’étape courante combine la <strong>création de la SARL Latitude 39</strong> (cabinet <strong>Secoval</strong>, Manosque) et la <strong>recherche de financement</strong> auprès des banques. L’acte authentique reste notarié. Viennent ensuite, dans le calendrier déjà fixé au dossier : l’<strong>acte authentique</strong>, les <strong>travaux</strong>, puis la <strong>mise en exploitation</strong> des lots 1 à 7.</p>
 
-<div class="frise-jalons" role="img" aria-label="Frise des jalons du projet SCI Latitude 39">
-  <p class="frise-badge">Étape courante — création SCI + recherche de financement</p>
+<div class="frise-jalons" role="img" aria-label="Frise des jalons du projet SARL Latitude 39">
+  <p class="frise-badge">Étape courante — création SARL + recherche de financement</p>
   <table class="frise-table">
     <tr>
       <td class="frise-etape fait">
@@ -464,9 +467,9 @@ Ces évolutions renforcent la capacité de croissance du domaine, sans modifier 
       </td>
       <td class="frise-etape courante">
         <span class="frise-dot" aria-hidden="true"></span>
-        <span class="frise-titre">Création SCI</span>
+        <span class="frise-titre">Création SARL</span>
         <span class="frise-etat">En cours</span>
-        <span class="frise-detail">Maître Lelouard</span>
+        <span class="frise-detail">Secoval · Manosque</span>
       </td>
       <td class="frise-etape courante">
         <span class="frise-dot" aria-hidden="true"></span>
@@ -505,7 +508,7 @@ Ces évolutions renforcent la capacité de croissance du domaine, sans modifier 
 | ---------------- | ------------------------------------------------------------------------------------------- |
 | Fait             | Offre d’achat signée                                                                        |
 | Fait — 9/10/2026 | Compromis de vente signé                                                                    |
-| En cours         | Création de la **SCI Latitude 39** (Maître Lelouard)                                        |
+| En cours         | Création de la **SARL Latitude 39** (cabinet **Secoval**, Manosque)                         |
 | En cours         | **Financement** — recherche d’emprunt (**650 000 €**, taux ≤ 4 %)                           |
 | ≤ 29/01/2027     | Condition suspensive — vente du bien Pénicaud / Portier (**147 000 €**)                     |
 | ≤ 01/03/2027     | Acte authentique                                                                            |

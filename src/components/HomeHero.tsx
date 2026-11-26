@@ -44,7 +44,7 @@ export function HomeHero() {
             transition={{ duration: 0.85, ease: [0.22, 1, 0.36, 1] }}
             className="font-display text-[clamp(2.5rem,6.5vw,5.25rem)] font-semibold leading-[0.92] tracking-tight text-white"
           >
-            SCI Latitude 39
+            SARL Latitude 39
           </motion.p>
 
           <motion.h1

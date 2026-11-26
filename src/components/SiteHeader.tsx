@@ -22,7 +22,7 @@ export function SiteHeader() {
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-3 sm:px-8 md:px-12 lg:px-16">
         <Link href="/" className="group min-w-0" onClick={() => setOpen(false)}>
           <span className="block font-display text-lg font-semibold tracking-tight text-verdon-900 group-hover:text-verdon-700 md:text-xl">
-            SCI Latitude 39
+            SARL Latitude 39
           </span>
           <span className="block truncate text-xs tracking-wide text-pierre-600 md:text-sm">
             Domaine Gréoux

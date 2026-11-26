@@ -1,6 +1,6 @@
 # Étude de marché — Domaine Gréoux-les-Bains
 
-**Emprunteur :** société civile immobilière Latitude 39 (création en cours)  
+**Emprunteur :** SARL Latitude 39 à l’IS (création en cours — cabinet Secoval, Manosque)  
 **Bien :** Domaine, 94 Chemin des Relarguiers, 04800 Gréoux-les-Bains  
 **Exploitation cible :** meublé de tourisme (7 logements), ouverture 12 mois  
 **Date :** 11 octobre 2026  
@@ -12,7 +12,7 @@
 
 ## 1. Objet et périmètre
 
-La présente étude éclaire le marché d’hébergement dans lequel s’inscrit l’acquisition, par la **société civile immobilière Latitude 39**, du domaine situé à Gréoux-les-Bains (Alpes-de-Haute-Provence), pour une exploitation en **meublé de tourisme**.
+La présente étude éclaire le marché d’hébergement dans lequel s’inscrit l’acquisition, par la **SARL Latitude 39**, du domaine situé à Gréoux-les-Bains (Alpes-de-Haute-Provence), pour une exploitation en **meublé de tourisme**.
 
 Le périmètre retenu est le suivant :
 
@@ -317,7 +317,7 @@ La concurrence en centre-ville est forte sur les petits logements curistes. Le d
 | Distribution | Site direct prioritaire, plateformes en appoint |
 | Clientèles | Curistes, familles Verdon, week-ends pêche/vélo, invités mariages, missions Cadarache |
 
-L’historique vendeur (chiffre d’affaires loyers d’environ **40 à 49 k€** sur 5 logements, 2023–2025) et le **pipeline 2027** (environ **26 k€**, 512 nuitées) démontrent que la demande sur le site existe avant la reprise complète par la société civile immobilière Latitude 39.
+L’historique vendeur (chiffre d’affaires loyers d’environ **40 à 49 k€** sur 5 logements, 2023–2025) et le **pipeline 2027** (environ **26 k€**, 512 nuitées) démontrent que la demande sur le site existe avant la reprise complète par la SARL Latitude 39.
 
 ---
 

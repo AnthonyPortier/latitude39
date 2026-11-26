@@ -6,7 +6,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Les associés",
   description:
-    "Les quatre associés de la SCI Latitude 39 — Pauline Renaux, Manon Pénicaud, Michaël Lezzi, Anthony Portier.",
+    "Les quatre associés de la SARL Latitude 39 — Pauline Renaux, Manon Pénicaud, Michaël Lezzi, Anthony Portier.",
 };
 
 type Associate = {
@@ -22,12 +22,12 @@ const associates: Associate[] = [
   {
     name: "Pauline Renaux",
     role: "Relation clients et messages",
-    meta: "25 % · apport 15 000 € · Gréoux-les-Bains",
+    meta: "25 % · capital 250 € · apport notaire 15 000 € · Gréoux-les-Bains",
     photo: {
       src: "/associes/pauline-renaux.jpg",
       alt: "Portrait de Pauline Renaux",
     },
-    bio: "Assistante dentaire en exercice (cabinet à Pierrevert), Pauline a développé un savoir-faire solide en accueil, écoute et organisation (enseignement, restauration, cabinet médical). Elle met ces compétences relationnelles au service de la relation clients de la SCI.",
+    bio: "Assistante dentaire en exercice (cabinet à Pierrevert), Pauline a développé un savoir-faire solide en accueil, écoute et organisation (enseignement, restauration, cabinet médical). Elle met ces compétences relationnelles au service de la relation clients de la SARL.",
     bullets: [
       "Échanges avec les voyageurs lorsque les messages automatisés ne suffisent pas",
       "Accueil de qualité — ton chaleureux, résolution des demandes hors script",
@@ -38,7 +38,7 @@ const associates: Associate[] = [
   {
     name: "Manon Pénicaud",
     role: "Suivi administratif, urbanisme, pilotage",
-    meta: "25 % · apport 15 000 € · Vinon-sur-Verdon",
+    meta: "25 % · capital 250 € · apport notaire 15 000 € · Vinon-sur-Verdon",
     photo: {
       src: "/associes/manon-penicaud.jpg",
       alt: "Portrait de Manon Pénicaud",
@@ -54,12 +54,12 @@ const associates: Associate[] = [
   {
     name: "Michaël Lezzi",
     role: "Jardin, piscine, gros entretien, location et maintenance des vélos",
-    meta: "25 % · apport 15 000 € · Gréoux-les-Bains",
+    meta: "25 % · capital 250 € · apport notaire 15 000 € · Gréoux-les-Bains",
     photo: {
       src: "/associes/michael-lezzi.jpg",
       alt: "Portrait de Michaël Lezzi",
     },
-    bio: "Professionnel du vélo, Michaël a géré une activité saisonnière de location de vélos à Gréoux (accueil, vente, suivi technique). Il apporte à la SCI l’entretien du domaine et la maintenance de la flotte de vélos à assistance électrique, sans prestataire externe.",
+    bio: "Professionnel du vélo, Michaël a géré une activité saisonnière de location de vélos à Gréoux (accueil, vente, suivi technique). Il apporte à la SARL l’entretien du domaine et la maintenance de la flotte de vélos à assistance électrique, sans prestataire externe.",
     bullets: [
       "Entretien courant du jardin, de la piscine et des abords (terrain ≈ 5 000 m²)",
       "Gros entretien technique en binôme avec Anthony Portier",
@@ -69,14 +69,15 @@ const associates: Associate[] = [
   },
   {
     name: "Anthony Portier",
-    role: "Travaux, ménage, présence numérique, expérience locative déjà prouvée",
-    meta: "25 % · apport 15 000 € · Vinon-sur-Verdon",
+    role: "Gérant (sans rémunération) · travaux, ménage, numérique",
+    meta: "25 % · capital 250 € · apport notaire 15 000 € · Vinon-sur-Verdon",
     photo: {
       src: "/associes/anthony-portier.jpg",
       alt: "Portrait d’Anthony Portier",
     },
-    bio: "Développeur web, Anthony exploite déjà avec succès un T2 meublé à Vinon — socle du scénario A*. Sur le domaine, il assure le suivi de chantier et les travaux en régie (menuiseries et clim = entreprises). Il prépare un CAP électricien (diplôme prévu juin 2027).",
+    bio: "Développeur web et gérant de la SARL (sans rémunération), Anthony exploite déjà avec succès un T2 meublé à Vinon — socle du scénario A*. Sur le domaine, il assure le suivi de chantier et les travaux en régie (menuiseries et clim = entreprises). Il prépare un CAP électricien (diplôme prévu juin 2027).",
     bullets: [
+      "Gérance sans rémunération — création Secoval (Manosque)",
       "Exploitation prouvée — T2 Vinon (référence du scénario A*)",
       "Suivi de chantier et travaux réalisés en interne",
       "Studio LMNP — mise en location d’ici environ un mois",
@@ -94,20 +95,21 @@ export default function AssociesPage() {
           Les associés
         </h1>
         <p className="mt-4 text-lg leading-relaxed text-pierre-700">
-          SCI Latitude 39 —{" "}
+          SARL Latitude 39 —{" "}
           <strong className="font-semibold text-pierre-800">
             création en cours
           </strong>{" "}
-          chez{" "}
+          (cabinet{" "}
+          <strong className="font-semibold text-pierre-800">Secoval</strong>,
+          Manosque). Siège : 94 Chemin des Relarguiers, 04800 Gréoux-les-Bains.
+          Capital social{" "}
+          <strong className="font-semibold text-pierre-800">1&nbsp;000&nbsp;€</strong>{" "}
+          (250&nbsp;€ × 4), parts à 25&nbsp;% chacun. Apports frais de notaire :{" "}
+          15&nbsp;000&nbsp;€ par associé (60&nbsp;000&nbsp;€),{" "}
           <strong className="font-semibold text-pierre-800">
-            Maître Lelouard
+            distincts du capital
           </strong>
-          , notaire de l’équipe. Quatre associés à parts égales (25&nbsp;%
-          chacun), apport de 15&nbsp;000&nbsp;€ par personne pour les{" "}
-          <strong className="font-semibold text-pierre-800">
-            frais de notaire
-          </strong>{" "}
-          (60&nbsp;000&nbsp;€ au total). Aucune rémunération en année&nbsp;1.
+          . Gérant : Anthony Portier, sans rémunération.
         </p>
         <p className="mt-3 text-sm text-pierre-600">
           Documents liés :{" "}
